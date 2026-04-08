@@ -1,0 +1,53 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>netstandard2.1</TargetFramework>
+		<Nullable>enable</Nullable>
+		<LangVersion>latest</LangVersion>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<AssemblyName>FacilityMeltdownMusicSync</AssemblyName>
+		<RootNamespace>FacilityMeltdownMusicSync</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+
+		<Reference Include="0Harmony">
+		  <HintPath>..\..\..\..\AppData\Roaming\com.kesomannen.gale\lethal-company\profiles\BRUTAL BRATVA\BepInEx\core\0Harmony.dll</HintPath>
+		</Reference>
+
+		<Reference Include="Assembly-CSharp">
+			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\Lethal Company\Lethal Company_Data\Managed\Assembly-CSharp.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="BepInEx">
+		  <HintPath>..\..\..\..\AppData\Roaming\com.kesomannen.gale\lethal-company\profiles\BRUTAL BRATVA\BepInEx\core\BepInEx.dll</HintPath>
+		</Reference>
+
+		<Reference Include="PizzaTowerEscapeMusic">
+			<HintPath>C:\Users\Admin\AppData\Roaming\com.kesomannen.gale\lethal-company\profiles\BRUTAL BRATVA\BepInEx\plugins\BGN-PizzaTowerEscapeMusic\PizzaTowerEscapeMusic.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Unity.Netcode.Runtime">
+			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\Lethal Company\Lethal Company_Data\Managed\Unity.Netcode.Runtime.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="UnityEngine">
+			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\Lethal Company\Lethal Company_Data\Managed\UnityEngine.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="UnityEngine.AudioModule">
+			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\Lethal Company\Lethal Company_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="UnityEngine.CoreModule">
+			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\Lethal Company\Lethal Company_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+	</ItemGroup>
+
+</Project>
