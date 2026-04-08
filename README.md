@@ -1,18 +1,41 @@
 # MeltdownSyncMusic
 
-BepInEx/Harmony mod for Lethal Company.
-Synchronizes custom meltdown music using PizzaTowerEscapeMusic for all clients.
+A small **BepInEx + Harmony** mod for **Lethal Company** that adds music synchronization between clients for **FacilityMeltdown** when using **PizzaTowerEscapeMusic**.
 
-## What is inside
-- Plugin bootstrap
-- Harmony patch for MusicManager
-- Logic for synced track playback
+## What this project is
 
-## Build
-Open the solution in Visual Studio / Rider and build the project.
+This mod patches the meltdown music flow so custom music behavior is handled more consistently across players.
 
-## Dependencies
-- "BepInExPack-5.4.2305"
-- Harmony
-- "BGN-PizzaTowerEscapeMusic-2.4.0"
-- "TeamXiaolan-FacilityMeltdown-2.8.3"
+The goal is simple: when a meltdown track is triggered, players should hear the same result instead of getting different music due to local randomness or async selection.
+
+## Why this exists
+
+When using custom meltdown music setups, music selection can become inconsistent in multiplayer.
+
+This project was made to experiment with a cleaner synchronized approach for meltdown music playback.
+
+## Current approach
+
+The current implementation uses a Harmony patch around:
+
+`MusicManager.PlayMusic`
+
+The patch intercepts the normal music flow and injects a synchronized result for meltdown-related playback.
+
+## Features
+
+- Sync-focused custom meltdown music behavior
+- Harmony-based patching
+
+## Project structure
+
+```text
+MeltdownSyncMusic/
+├─ Plugin.cs.slnx
+├─ Plugin.cs/
+│  ├─ FacilityMeltdownMusicSync.csproj
+│  ├─ Plugin.cs
+│  └─ MusicManagerPatch.cs
+├─ README.md
+├─ LICENSE
+└─ .gitignore
